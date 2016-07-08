@@ -31,7 +31,7 @@ git merge upstream/master
 ```
 [More on syncing your fork](https://help.github.com/articles/syncing-a-fork/)
 
-6) Push the synced fork back to your personal online repository.  This will update your online repository with the files on your hard drive.
+5) Push the synced fork back to your personal online repository.  This will update your online repository with the files on your hard drive.
 ```
 git push origin master
 ```
