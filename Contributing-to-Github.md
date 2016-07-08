@@ -3,6 +3,7 @@
 ### If you're going to contribute, the first thing you need to do is to set up, or sync your environment:
 
 1) Fork the repo.  This means you create a new repository in your own environment.  The fork button is on the github repository page, use your browser.
+
 [More info on forking](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository)
 
 2) Clone your fork.  This means you will copy the files from your personal repository to your local computer.  There is a clone button on your repository, so use your browser, or commandline:
@@ -19,7 +20,7 @@ git remote -v
 git remote add upstream https://github.com/octocat/Spoon-Knife.git
 git remote -v
 ```
-https://help.github.com/articles/fork-a-repo/#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository
+[More info on configuring your fork](https://help.github.com/articles/fork-a-repo/#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository)
 
 4) Sync your fork.  This means download the newest code from the upstream repository you just configured, to your local hard drive.  You don't need to do this (steps #4-#6) if you created your fork just now, but you should sync your fork before you start developing features.  This step doesn't change your online repository, just local hard drive.  Use the commandline:
 ```
@@ -28,13 +29,13 @@ git fetch upstream
 git checkout master
 git merge upstream/master
 ```
-https://help.github.com/articles/syncing-a-fork/
+[More info on syncing your fork](https://help.github.com/articles/syncing-a-fork/)
 
 6) Push the synced fork back to your personal online repository.  This will update your online repository with the files on your hard drive.
 ```
 git push origin master
 ```
-https://help.github.com/articles/pushing-to-a-remote/
+[More info on pushing your fork](https://help.github.com/articles/pushing-to-a-remote/)
 
 Once your environment is set up 
 
