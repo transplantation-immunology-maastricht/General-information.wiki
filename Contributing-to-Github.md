@@ -3,14 +3,14 @@
 ### If you're going to contribute, the first thing you need to do is to set up, or sync your environment:
 
 1) Fork the repo.  This means you create a new repository in your own environment.  The fork button is on the github repository page, use your browser.
-https://help.github.com/articles/fork-a-repo/#fork-an-example-repository
+[More info on forking](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository)
 
 2) Clone your fork.  This means you will copy the files from your personal repository to your local computer.  There is a clone button on your repository, so use your browser, or commandline:
 ```
 cd ../GithubRepository/
 git clone https://github.com/YOUR-USERNAME/Spoon-Knife
 ```
-https://help.github.com/articles/fork-a-repo/#step-2-create-a-local-clone-of-your-fork
+[More info on cloning a fork](https://help.github.com/articles/fork-a-repo/#step-2-create-a-local-clone-of-your-fork)
 
 3) Configure your fork so it can sync with the upstream repository.  By default, there is no upstream repository configured.  You should add the parent repository, otherwise you won't see new upstream code changes.  Use commandline:
 ```
