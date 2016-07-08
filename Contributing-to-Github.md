@@ -41,14 +41,24 @@ Once your environment is set up, you can begin adding code.
 
 1) Create your new fork, and/or sync your existing fork with it's upstream.  You probably already did this in the steps above.
 
-2) Create a branch.  Branches are often created to represent a new feature on a software project.  Maybe your branch is called "Adding code for mac" or "Updating MinION fast5 keys"
+2) Create a branch.  Branches are often created to represent a new feature on a software project.  Maybe your branch is called "Fixing the random crash" or "Updating MinION fast5 keys"
+```
+git checkout -b [name_of_your_new_branch]
+git push origin [name_of_your_new_branch]
+git fetch [name_of_your_remote]
+```
+
+
 
 3) Make code changes.  Any editor you choose, just work on the local repository files on your computer.
 
+4) Check in or push your code changes.
 
-6) Push the synced fork back to your personal online repository.  Do this when a) You just synced your fork, b) You changed code significantly, c) You're done working for the day.
+5) Merge your branch with your master branch.
 
-6) 
+6) Pull request the files back to the upstream repository.
+
+7) Remove your feature branch, since that code is now in the main repository.
 
 Many of these steps can be accomplished using a [Github Desktop GUI](https://desktop.github.com/).  It should follow the same general steps for modifying code, but the GUI may use different terminology.
 
