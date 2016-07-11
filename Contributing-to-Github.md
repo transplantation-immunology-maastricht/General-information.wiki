@@ -1,10 +1,12 @@
 # Contributing 
 
-Here's some general/basic Github information on how to contribute to these projects.  The first thing you need to do is to set up your environment.  Using MinION-extractor-GUI as an example:
+Here's some general/basic Github information on how to contribute to these projects.  These instructions are commandline or browser based.  Many of these steps can also be accomplished using [Github Desktop GUI](https://desktop.github.com/).  
 
-### Prepare your fork.
+The first thing you need to do is to set up your environment.  Using MinION-extractor-GUI as an example:
 
-1) Fork the repo.  This means you create a new repository in your own environment.  The fork button is on the [github repository page](https://github.com/transplantation-immunology/MinION-extractor-GUI), use your browser.
+## Fork the repository and prepare your environment.
+
+1) Fork the repo.  This means you create a new online repository in your own environment.  The fork button is on the [github repository page](https://github.com/transplantation-immunology/MinION-extractor-GUI), use your browser.
 
 [More on forking](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository)
 
@@ -24,7 +26,7 @@ git remote -v
 ```
 [More on configuring your fork](https://help.github.com/articles/fork-a-repo/#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository)
 
-4) Sync your fork.  This means download the newest code from the upstream repository you just configured, to your local hard drive.  You don't need to do this (steps #4-#5) if you created your fork just now, since you're already up to date, but you should sync your fork before you start developing features.  This step doesn't modify your online repository, only your local hard drive.  Use the commandline:
+4) Sync your fork.  This means download the newest code from the upstream repository, to your local hard drive.  You don't need to do this (steps #4-#5) if you created your fork just now, but you should sync your fork before you start developing features.  This step doesn't modify your online repository, only your local hard drive.  
 ```
 cd ../GithubWorkDir/MinION-extractor-GUI
 git fetch upstream
@@ -33,13 +35,13 @@ git merge upstream/master
 ```
 [More on syncing your fork](https://help.github.com/articles/syncing-a-fork/)
 
-5) Push the synced fork back to your personal online repository.  Syncing only updated files on your hard drive, push will update your online repository with the latest code (including your changes).
+5) Push the synced fork back to your personal online repository.  Syncing only updated files on your hard drive, this push will update your online repository with the latest code (including any new changes).
 ```
 git push origin master
 ```
 [More on pushing your fork](https://help.github.com/articles/pushing-to-a-remote/)
 
-### Modify Code and upload changes.
+## Modify Code and upload changes.
 
 Once your environment is set up, you can begin changing/adding code.
 
@@ -52,21 +54,22 @@ git branch
 git checkout -b 'new_fast5_keys'
 git branch
 ```
+[More on branches](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/)
 
-3) Make code changes in your Github work directory.  Use your preferred text editor.  There are likely some scripts included (*.sh or *.bat) to launch the project to get started.  If you created new code files, you will need to add them to the project:
+3) Make code changes in your Github work directory.  Use your preferred text editor.  There are likely some scripts included (*.sh or *.bat) to launch the project to get started.  If you create new code files, you will need to add them to the project:
 ```
 cd ../GithubWorkDir/MinION-extractor-GUI/src
 git add helloworld.py
 ```
+[Or use git add . to add all new files](https://help.github.com/articles/adding-a-file-to-a-repository-from-the-command-line/)
 
-4) Commit your code changes.  This should inform you of the changed files, and you can choose which to commit.
+4) Commit your code changes.  This should inform you of all new files, changes and any conflicts.
 ```
 cd ../GithubWorkDir/MinION-extractor-GUI
 git commit -a -m 'adding helloworld.py'
 ```
 
-5) Push your code changes.  This will update the branch on your online repository.  "origin" should still be configured to point at your fork.
-
+5) Push your code changes.  This will update the feature branch on your online repository.  "origin" should still be configured to point at your fork.
 ```
 cd ../GithubWorkDir/MinION-extractor-GUI
 git remote -v
@@ -82,16 +85,17 @@ git merge new_fast5_keys
 git push origin master
 ```
 
-7) When your new feature code is up to date, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files, please add a comment describing what has changed.  
+7) When your new feature code is ready to go, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files, please add a comment describing what has changed.  
 
 The base fork should be: transplantation-immunology/MinION-extractor-GUI : master
 
 The head fork should be: YOUR-USERNAME/MinION-extractor-GUI : master
+[More on pull requests](https://help.github.com/articles/creating-a-pull-request/)
 
-8) A representative of tranplantation-immunology will review and merge your pull request.  Probably.
+8) A member of tranplantation-immunology will review and merge your pull request.  Probably.
 
 9) If you wish, after your pull request is merged into the you can [remove your feature branch.](https://help.github.com/articles/viewing-branches-in-your-repository/)  No need to have old branches lingering about.
 
-Many of these steps can be accomplished using a [Github Desktop GUI](https://desktop.github.com/).  It should follow the same general steps for modifying code, but the GUI may use different terminology.
+Many of these steps can be accomplished using a [Github Desktop GUI](https://desktop.github.com/) for Windows or Mac.  You should generally follow the same general steps, but the GUI may use different terminology.
 
 When any of these steps fail, or if your files cannot be merged automatically, then use [Google](https://www.google.com/search?q=fixing+Github+merge+conflicts) to determine a solution.  Many people have already had the same problem you have.
