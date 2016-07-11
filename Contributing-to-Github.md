@@ -47,7 +47,7 @@ Once your environment is set up, you can begin changing/adding code.
 
 1) Fork the project, or sync your existing fork with it's upstream.  See steps #1-#5 above.
 
-2) Create a branch and check it out.  Branches are often named to represent a new feature or bug fix.  Maybe it is called "Fixing_mac_crash" or "new_fast5_keys".  Use 'git branch' to verify what branch is currently checked out, for steps #3-#5 you need the feature branch, not the master branch.
+2) Create a branch and check it out.  Branches are often named to represent a new feature or bug fix.  Maybe it is called "Fixing_mac_crash" or "new_fast5_keys".  Use 'git branch' to verify what branch is currently checked out, for steps #3-#5 you are working in feature branch, not the master branch.
 ```
 cd ../GithubWorkDir/MinION-extractor-GUI
 git branch
