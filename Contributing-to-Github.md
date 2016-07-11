@@ -45,7 +45,7 @@ Once your environment is set up, you can begin changing/adding code.
 
 1) Fork the project, or sync your existing fork with it's upstream.  See steps #1-#5 above.
 
-2) Create a branch and check it out.  Branches are often named to represent a new feature or bug fix.  Maybe it is called "Fixing_mac_crash" or "Updating_fast5_keys"
+2) Create a branch and check it out.  Branches are often named to represent a new feature or bug fix.  Maybe it is called "Fixing_mac_crash" or "new_fast5_keys"
 ```
 cd ../GithubRepository/MinION-extractor-GUI
 git branch
@@ -53,24 +53,38 @@ git checkout -b 'new_fast5_keys'
 git branch
 ```
 
-3) Make code changes in your Github work directory.  Use your preferred text editor.  There are likely some scripts included (*.sh or *.bat) to launch the project to get started.  
+3) Make code changes in your Github work directory.  Use your preferred text editor.  There are likely some scripts included (*.sh or *.bat) to launch the project to get started.  If you created new code files, you will need to add them to the project:
+```
+cd ../GithubRepository/MinION-extractor-GUI/src
+git add helloworld.py
+```
+
+4) Commit your code changes.  This should inform you of the changed files, and you can choose which to commit.
+```
+cd ../GithubRepository/MinION-extractor-GUI
+git commit -a -m 'adding helloworld.py'
+```
+
+5) Push your code changes.  This will update the branch on your online repository.  "origin" should still be configured to point at your fork.
 
 ```
-git commit -a -m 'added a new footer [issue 53]'
-```
-
-4) Check in or push your code changes.
-
-```
+cd ../GithubRepository/MinION-extractor-GUI
+git remote -v
 git push origin 'new_fast5_keys'
-git fetch 'new_fast5_keys'
 ```
 
-5) Merge your branch with your master branch.
+6) Merging your fork's feature branch into it's master branch takes a few steps:  Checkout your fork's master branch, update master from it's origin, merge your feature branch into master branch, and push local changes to your repository.
+```
+cd ../GithubRepository/MinION-extractor-GUI
+git checkout master
+git pull origin master
+git merge new_fast5_keys
+git push origin master
+```
 
-6) Pull request the files back to the upstream repository.
+7) Pull request the files back to the upstream repository.
 
-7) Remove your feature branch, since that code is now in the main repository.
+8) Remove your feature branch, since that code is now in the main repository.
 
 Many of these steps can be accomplished using a [Github Desktop GUI](https://desktop.github.com/).  It should follow the same general steps for modifying code, but the GUI may use different terminology.
 
