@@ -63,7 +63,7 @@ git add helloworld.py
 ```
 [Or use git add . to add all new files](https://help.github.com/articles/adding-a-file-to-a-repository-from-the-command-line/)
 
-4) Commit your code changes.  This should inform you of all new files, changes and any conflicts.
+4) Commit your code changes.  Commit will stage your modifications, and get them ready to push to your online repository.  This will inform you of all changes, new files, and conflicts.
 ```
 cd ../GithubWorkDir/MinION-extractor-GUI
 git commit -a -m 'adding helloworld.py'
@@ -75,6 +75,7 @@ cd ../GithubWorkDir/MinION-extractor-GUI
 git remote -v
 git push origin 'new_fast5_keys'
 ```
+[More on git push](https://help.github.com/articles/pushing-to-a-remote/)
 
 6) Merging your fork's feature branch into it's master branch takes a few steps:  Checkout your fork's master branch, update master from it's origin, merge your feature branch into master branch, and push local changes to your repository.
 ```
@@ -84,6 +85,7 @@ git pull origin master
 git merge new_fast5_keys
 git push origin master
 ```
+[When you have problems merging](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/)
 
 7) When the code on your fork is at a major milestone, such as completing a new feature, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files, please add a comment describing what has changed.  
 
