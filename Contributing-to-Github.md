@@ -82,10 +82,11 @@ git merge new_fast5_keys
 git push origin master
 ```
 
-7) When your new feature code is up to date, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files.  The base fork should be:
-transplantation-immunology/MinION-extractor-GUI:master
-and the head fork should be:
-YOUR-USERNAME/MinION-extractor-GUI:master
+7) When your new feature code is up to date, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files, please add a comment describing what has changed.  
+
+The base fork should be: transplantation-immunology/MinION-extractor-GUI : master
+
+The head fork should be: YOUR-USERNAME/MinION-extractor-GUI : master
 
 8) A representative of tranplantation-immunology will review and merge your pull request.  Probably.
 
