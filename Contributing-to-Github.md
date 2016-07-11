@@ -85,17 +85,18 @@ git merge new_fast5_keys
 git push origin master
 ```
 
-7) When your new feature code is ready to go, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files, please add a comment describing what has changed.  
+7) When the code on your fork is at a major milestone, such as completing a new feature, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files, please add a comment describing what has changed.  
 
 The base fork should be: transplantation-immunology/MinION-extractor-GUI : master
 
 The head fork should be: YOUR-USERNAME/MinION-extractor-GUI : master
+
 [More on pull requests](https://help.github.com/articles/creating-a-pull-request/)
 
 8) A member of tranplantation-immunology will review and merge your pull request.  Probably.
 
-9) If you wish, after your pull request is merged into the you can [remove your feature branch.](https://help.github.com/articles/viewing-branches-in-your-repository/)  No need to have old branches lingering about.
+9) If you wish, after your pull request is merged into the base repository, you can [remove your feature branch.](https://help.github.com/articles/viewing-branches-in-your-repository/)  No need to have old branches lingering about.
 
-Many of these steps can be accomplished using a [Github Desktop GUI](https://desktop.github.com/) for Windows or Mac.  You should generally follow the same general steps, but the GUI may use different terminology.
+Many of the previous steps can be accomplished using a [Github Desktop GUI](https://desktop.github.com/) for Windows or Mac.  You should generally follow the same general steps, but the GUI may use different terminology.
 
-When any of these steps fail, or if your files cannot be merged automatically, then use [Google](https://www.google.com/search?q=fixing+Github+merge+conflicts) to determine a solution.  Many people have already had the same problem you have.
+When any of these steps fail, or if your files cannot be merged automatically, then use [Google](https://www.google.com/search?q=fixing+Github+merge+conflicts) to determine a solution.  Many people have surely already had the same problem as you.
