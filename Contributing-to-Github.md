@@ -43,18 +43,28 @@ git push origin master
 
 Once your environment is set up, you can begin changing/adding code.
 
-1) Fork the project, and/or sync your existing fork with it's upstream.  See steps #1-#5 above.
+1) Fork the project, or sync your existing fork with it's upstream.  See steps #1-#5 above.
 
-2) Create a branch.  Branches are often named to represent a new feature or bug fix.  Maybe it is called "Fixing the crash on mac" or "Updating fast5 keys"
+2) Create a branch and check it out.  Branches are often named to represent a new feature or bug fix.  Maybe it is called "Fixing_mac_crash" or "Updating_fast5_keys"
 ```
-git checkout -b [name_of_your_new_branch]
-git push origin [name_of_your_new_branch]
-git fetch [name_of_your_remote]
+cd ../GithubRepository/MinION-extractor-GUI
+git branch
+git checkout -b 'new_fast5_keys'
+git branch
 ```
 
-3) Make code changes in your Github work directory.  Use your preferred text editor.  There is likely some scripts included (*.sh or *.bat) to launch the project to get started.
+3) Make code changes in your Github work directory.  Use your preferred text editor.  There are likely some scripts included (*.sh or *.bat) to launch the project to get started.  
+
+```
+git commit -a -m 'added a new footer [issue 53]'
+```
 
 4) Check in or push your code changes.
+
+```
+git push origin 'new_fast5_keys'
+git fetch 'new_fast5_keys'
+```
 
 5) Merge your branch with your master branch.
 
