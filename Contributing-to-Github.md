@@ -6,7 +6,7 @@ The first thing you need to do is to set up your environment.  Using MinION-extr
 
 ## Fork the repository and prepare your environment.
 
-1) Fork the repo.  This means you create a new online repository in your own environment.  The fork button is on the [github repository page](https://github.com/transplantation-immunology/MinION-extractor-GUI), use your browser.
+1) Fork the repo.  This means you create a new online repository in your own environment.  The fork button is on the [github repository page](https://github.com/transplantation-immunology-maastricht/MinION-extractor-GUI), use your browser.
 
 [More on forking](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository)
 
@@ -21,7 +21,7 @@ git clone https://github.com/YOUR-USERNAME/MinION-extractor-GUI
 ```
 cd ../GithubWorkDir/MinION-extractor-GUI
 git remote -v
-git remote add upstream https://github.com/transplantation-immunology/MinION-extractor-GUI.git
+git remote add upstream https://github.com/transplantation-immunology-maastricht/MinION-extractor-GUI.git
 git remote -v
 ```
 [More on configuring your fork](https://help.github.com/articles/fork-a-repo/#step-3-configure-git-to-sync-your-fork-with-the-original-spoon-knife-repository)
@@ -89,7 +89,7 @@ git push origin master
 
 7) When the code on your fork is at a major milestone, such as completing a new feature, you can start a pull request.  In your browser, go to your fork's master branch, and push the "New Pull Request" button.  The pull request should show you all changed files, please add a comment describing what has changed.  
 
-The base fork should be: transplantation-immunology/MinION-extractor-GUI : master
+The base fork should be: transplantation-immunology-maastricht/MinION-extractor-GUI : master
 
 The head fork should be: YOUR-USERNAME/MinION-extractor-GUI : master
 
